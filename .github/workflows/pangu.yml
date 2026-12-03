@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: 20
 
-      - run: npm install pangu
+      - run: npm install pangu@7.2.1
 
       - run: node process.js
 
