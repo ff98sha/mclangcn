@@ -96,7 +96,15 @@
     "midgameTips.66",
     "midgameTips.67",
     "midgameTips.68",
-    "midgameTips.69"
+    "midgameTips.69",
+    "midgameTips.70",
+    "midgameTips.71",
+    "midgameTips.72",
+    "midgameTips.73",
+    "midgameTips.74",
+    "midgameTips.75",
+    "midgameTips.76",
+    "midgameTips.77"
   ],
   "late_game_loading_messages": [
     "onlinePlay.message",
@@ -181,6 +189,14 @@
     "midgameTips.67",
     "midgameTips.68",
     "midgameTips.69",
+    "midgameTips.70",
+    "midgameTips.71",
+    "midgameTips.72",
+    "midgameTips.73",
+    "midgameTips.74",
+    "midgameTips.75",
+    "midgameTips.76",
+    "midgameTips.77",
     "lategameTips.1",
     "lategameTips.2",
     "lategameTips.3",
@@ -207,7 +223,8 @@
     "lategameTips.24",
     "lategameTips.25",
     "lategameTips.26",
-    "lategameTips.27"
+    "lategameTips.27",
+    "lategameTips.28"
   ],
   "creative_loading_messages": [
     "onlinePlay.message",
@@ -233,7 +250,15 @@
     "tips.creative.20",
     "tips.creative.21",
     "tips.creative.22",
-    "tips.creative.23"
+    "tips.creative.23",
+    "midgameTips.70",
+    "midgameTips.72",
+    "midgameTips.73",
+    "midgameTips.74",
+    "midgameTips.75",
+    "midgameTips.76",
+    "midgameTips.77",
+    "lategameTips.28"
   ],
   "editor_loading_messages": [
     "beginnerTips.1",
@@ -317,6 +342,14 @@
     "midgameTips.67",
     "midgameTips.68",
     "midgameTips.69",
+    "midgameTips.70",
+    "midgameTips.71",
+    "midgameTips.72",
+    "midgameTips.73",
+    "midgameTips.74",
+    "midgameTips.75",
+    "midgameTips.76",
+    "midgameTips.77",
     "lategameTips.1",
     "lategameTips.2",
     "lategameTips.3",
@@ -343,21 +376,15 @@
     "lategameTips.24",
     "lategameTips.25",
     "lategameTips.26",
-    "lategameTips.27"
+    "lategameTips.27",
+    "lategameTips.28"
   ],
   "realms_loading_messages": [
-    "onlinePlay.message",
     "tips.realms.1",
     "tips.realms.2",
     "tips.realms.3",
     "tips.realms.4",
-    "tips.realms.5",
-    "tips.realms.6",
-    "tips.realms.7",
-    "tips.realms.8",
-    "tips.realms.9",
-    "tips.realms.10",
-    "tips.realms.11"
+    "tips.realms.5"
   ],
   "addons_loading_messages": [
     "onlinePlay.message",
@@ -365,17 +392,12 @@
     "progressScreen.message.modifiedWorldWarning.2",
     "progressScreen.message.modifiedWorldWarning.3",
     "progressScreen.message.modifiedWorldWarning.4",
-    "progressScreen.message.modifiedWorldWarning.5",
-    "progressScreen.message.modifiedWorldWarning.6",
-    "progressScreen.message.modifiedWorldWarning.7",
-    "progressScreen.message.modifiedWorldWarning.8"
+    "progressScreen.message.modifiedWorldWarning.5"
   ],
   "store_progress_tooltips": [
     "store.progress.dialog.tooltip.1",
     "store.progress.dialog.tooltip.2",
     "store.progress.dialog.tooltip.3",
-    "store.progress.dialog.tooltip.4",
-    "store.progress.dialog.tooltip.5",
-    "store.progress.dialog.tooltip.6"
+    "store.progress.dialog.tooltip.4"
   ]
 }
