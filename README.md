@@ -8,9 +8,9 @@ An optimised Chinese Simplified translation for Minecraft Bedrock Edition.
 
 License Under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed)
 
-仅适用于正式版。对于Beta/Preview版请点击[此处](https://github.com/SomethingStillWrong/mclangcn-beta)。
+仅适用于正式版。对于Beta/Preview版请点击[此处](https://github.com/JYN2018X/mclangcn-beta)。
 
-Only for release versions. For Beta/Preview versions user please click [here](https://github.com/SomethingStillWrong/mclangcn-beta).
+Only for release versions. For Beta/Preview versions user please click [here](https://github.com/JYN2018X/mclangcn-beta).
 
 GitHub：[https://github.com/ff98sha/mclangcn](https://github.com/ff98sha/mclangcn)
 
@@ -21,4 +21,3 @@ GitHub：[https://github.com/ff98sha/mclangcn](https://github.com/ff98sha/mclang
 MINEBBS：[https://www.minebbs.com/resources/8447/](https://www.minebbs.com/resources/8447/)
 
 Crowdin：[https://zh.crowdin.com/project/mclangcn](https://zh.crowdin.com/project/mclangcn)
-
